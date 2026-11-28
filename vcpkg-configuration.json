@@ -1,0 +1,22 @@
+{
+    "registries": [
+        {
+            "name": "arm",
+            "kind": "artifact",
+            "location": "https://artifacts.tools.arm.com/vcpkg-registry"
+        }
+    ],
+    "requires": {
+        "arm:tools/open-cmsis-pack/cmsis-toolbox": "2.0.0",
+        "arm:compilers/arm/armclang": "6.20.0",
+        "arm:compilers/arm/armclang-fusa": "6.16.2",
+        "arm:debuggers/arm/armdbg": "6.0.0",
+        "arm:tools/arm/mdk-toolbox": "1.0.0",
+        "arm:models/arm/avh-fvp": "11.22.39",
+        "arm:compilers/arm/arm-none-eabi-gcc": "12.2.1-mpacbti",
+        "arm:compilers/iar/cxarm": "9.60.4",
+        "arm:tools/kitware/cmake": "4.4.0",
+        "arm:compilers/arm/llvm-embedded": "19.1.1",
+        "arm:tools/ninja-build/ninja": "1.10.2"
+    }
+}
