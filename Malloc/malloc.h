@@ -19,44 +19,44 @@
 #define NULL 0
 #endif
 
-#define SRAMIN	0	//─┌▓┐─┌┤ц│╪
-#define SRAMEX  1	//═т▓┐─┌┤ц│╪
+#define SRAMIN	0	//я┐╜┌▓я┐╜я┐╜┌┤я┐╜я┐╜
+#define SRAMEX  1	//я┐╜т▓┐я┐╜┌┤я┐╜я┐╜
 
 
-//mem1─┌┤ц▓╬╩¤╔ш╢и.mem1═ъ╚л┤ж╙┌─┌▓┐SRAM└я├ц
-#define MEM1_BLOCK_SIZE			32  	  						//─┌┤ц┐щ┤є╨б╬к32╫╓╜┌
-#define MEM1_MAX_SIZE			92*1024  						//╫ю┤є╣▄└э─┌┤ц 96K
-#define MEM1_ALLOC_TABLE_SIZE	MEM1_MAX_SIZE/MEM1_BLOCK_SIZE 	//─┌┤ц▒э┤є╨б
+//mem1я┐╜┌┤я┐╜я┐╜я┐╜я┐╜я┐╜ш╢и.mem1я┐╜я┐╜╚ля┐╜я┐╜я┐╜я┐╜я┐╜┌▓я┐╜SRAMя┐╜я┐╜я┐╜я┐╜
+#define MEM1_BLOCK_SIZE			32  	  						//я┐╜┌┤я┐╜я┐╜я┐╜╨б╬к32я┐╜╓╜я┐╜
+#define MEM1_MAX_SIZE			16*1024  						//я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜┌┤я┐╜ 16K
+#define MEM1_ALLOC_TABLE_SIZE	MEM1_MAX_SIZE/MEM1_BLOCK_SIZE 	//я┐╜┌┤я┐╜я┐╜я┐╜я┐╜╨б
 
-//mem2─┌┤ц▓╬╩¤╔ш╢и.mem2╡──┌┤ц│╪┤ж╙┌═т▓┐SRAM└я├ц,╞ф╦√╡─┤ж╙┌─┌▓┐SRAM└я├ц
-#define MEM2_BLOCK_SIZE			32  	  						//─┌┤ц┐щ┤є╨б╬к32╫╓╜┌
-#define MEM2_MAX_SIZE			200*1024  						//╫ю┤є╣▄└э─┌┤ц 200K
-#define MEM2_ALLOC_TABLE_SIZE	MEM2_MAX_SIZE/MEM2_BLOCK_SIZE 	//─┌┤ц▒э┤є╨б
+//mem2я┐╜┌┤я┐╜я┐╜я┐╜я┐╜я┐╜ш╢и.mem2я┐╜я┐╜я┐╜┌┤я┐╜╪┤я┐╜я┐╜я┐╜я┐╜т▓┐SRAMя┐╜я┐╜я┐╜я┐╜,я┐╜я┐╜я┐╜я┐╜я┐╜─┤я┐╜я┐╜я┐╜я┐╜┌▓я┐╜SRAMя┐╜я┐╜я┐╜я┐╜
+#define MEM2_BLOCK_SIZE			32  	  						//я┐╜┌┤я┐╜я┐╜я┐╜╨б╬к32я┐╜╓╜я┐╜
+#define MEM2_MAX_SIZE			32*1024  						//я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜┌┤я┐╜ 32K
+#define MEM2_ALLOC_TABLE_SIZE	MEM2_MAX_SIZE/MEM2_BLOCK_SIZE 	//я┐╜┌┤я┐╜я┐╜я┐╜я┐╜╨б
 		 
 		 
-//─┌┤ц╣▄└э┐╪╓╞╞ў
+//я┐╜┌┤я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜
 struct _m_mallco_dev
 {
-	void (*init)(u8);					//│ї╩╝╗п
-	u8 (*perused)(u8);		  	    	//─┌┤ц╩╣╙├┬╩
-	u8 	*membase[2];					//─┌┤ц│╪ ╣▄└э2╕Ў╟°╙Є╡──┌┤ц
-	u16 *memmap[2]; 					//─┌┤ц╣▄└э╫┤╠м▒э
-	u8  memrdy[2]; 						//─┌┤ц╣▄└э╩╟╖ё╛═╨ў
+	void (*init)(u8);					//я┐╜я┐╜╩╝я┐╜я┐╜
+	u8 (*perused)(u8);		  	    	//я┐╜┌┤я┐╜╩╣я┐╜я┐╜я┐╜я┐╜
+	u8 	*membase[2];					//я┐╜┌┤я┐╜я┐╜ я┐╜я┐╜я┐╜я┐╜2я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜┌┤я┐╜
+	u16 *memmap[2]; 					//я┐╜┌┤я┐╜я┐╜я┐╜я┐╜╫┤╠мя┐╜я┐╜
+	u8  memrdy[2]; 						//я┐╜┌┤я┐╜я┐╜я┐╜я┐╜я┐╜╟╖я┐╜я┐╜я┐╜я┐╜
 };
-extern struct _m_mallco_dev mallco_dev;	 //╘┌mallco.c└я├ц╢и╥х
+extern struct _m_mallco_dev mallco_dev;	 //я┐╜я┐╜mallco.cя┐╜я┐╜я┐╜ц╢ия┐╜я┐╜
 
-void mymemset(void *s,u8 c,u32 count);	 //╔ш╓├─┌┤ц
-void mymemcpy(void *des,void *src,u32 n);//╕┤╓╞─┌┤ц 
+void mymemset(void *s,u8 c,u32 count);	 //я┐╜я┐╜я┐╜я┐╜я┐╜┌┤я┐╜
+void mymemcpy(void *des,void *src,u32 n);//я┐╜я┐╜я┐╜я┐╜я┐╜┌┤я┐╜ 
 
-void mem_init(u8 memx);					 //─┌┤ц╣▄└э│ї╩╝╗п║п╩¤(═т/─┌▓┐╡ў╙├)
-u32 mem_malloc(u8 memx,u32 size);		 //─┌┤ц╖╓┼ф(─┌▓┐╡ў╙├)
-u8 mem_free(u8 memx,u32 offset);		 //─┌┤ц╩═╖┼(─┌▓┐╡ў╙├)
-u8 mem_perused(u8 memx);				 //╗ё╡├─┌┤ц╩╣╙├┬╩(═т/─┌▓┐╡ў╙├) 
+void mem_init(u8 memx);					 //я┐╜┌┤я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜╩╝я┐╜я┐╜я┐╜я┐╜я┐╜я┐╜(я┐╜я┐╜/я┐╜┌▓я┐╜я┐╜я┐╜я┐╜я┐╜)
+u32 mem_malloc(u8 memx,u32 size);		 //я┐╜┌┤я┐╜я┐╜я┐╜я┐╜(я┐╜┌▓я┐╜я┐╜я┐╜я┐╜я┐╜)
+u8 mem_free(u8 memx,u32 offset);		 //я┐╜┌┤я┐╜я┐╜═╖я┐╜(я┐╜┌▓я┐╜я┐╜я┐╜я┐╜я┐╜)
+u8 mem_perused(u8 memx);				 //я┐╜я┐╜я┐╜я┐╜┌┤я┐╜╩╣я┐╜я┐╜я┐╜я┐╜(я┐╜я┐╜/я┐╜┌▓я┐╜я┐╜я┐╜я┐╜я┐╜) 
 ////////////////////////////////////////////////////////////////////////////////
-//╙├╗з╡ў╙├║п╩¤
-void myfree(u8 memx,void *ptr);  			//─┌┤ц╩═╖┼(═т▓┐╡ў╙├)
-void *mymalloc(u8 memx,u32 size);			//─┌┤ц╖╓┼ф(═т▓┐╡ў╙├)
-void *myrealloc(u8 memx,void *ptr,u32 size);//╓╪╨┬╖╓┼ф─┌┤ц(═т▓┐╡ў╙├)
+//я┐╜├╗я┐╜я┐╜я┐╜я┐╜├║я┐╜я┐╜я┐╜
+void myfree(u8 memx,void *ptr);  			//я┐╜┌┤я┐╜я┐╜═╖я┐╜(я┐╜т▓┐я┐╜я┐╜я┐╜я┐╜)
+void *mymalloc(u8 memx,u32 size);			//я┐╜┌┤я┐╜я┐╜я┐╜я┐╜(я┐╜т▓┐я┐╜я┐╜я┐╜я┐╜)
+void *myrealloc(u8 memx,void *ptr,u32 size);//я┐╜я┐╜я┐╜┬╖я┐╜я┐╜я┐╜я┐╜┌┤я┐╜(я┐╜т▓┐я┐╜я┐╜я┐╜я┐╜)
 #endif
 
 
