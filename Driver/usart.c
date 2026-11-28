@@ -9,7 +9,10 @@
 
 
 //std lib need function
-
+struct __FILE
+{
+	int handle;
+};
 FILE __stdout;
 //define _sys_exit()
 void _sys_exit(int x)

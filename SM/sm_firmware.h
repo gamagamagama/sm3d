@@ -71,14 +71,17 @@ bool IsStopped(void);
 
 void enquecommand(const char *cmd); //put an ascii command at the end of the current buffer.
 //void enquecommand_P(const char *cmd); //put an ascii command at the end of the current buffer, read from flash
+
+bool code_seen(char code);
+void filament_stat(void);
 void prepare_arc_move(u8 isclockwise);
 
 void clamp_to_software_endstops(float target[3]);
 
 typedef struct
 {
-	char cmdbuffer[BUFSIZE][MAX_CMD_SIZE];	//gcodeÃüÁî»º³å
-	char type[BUFSIZE];						//gcodeÃüÁîÀ´Ô´ÀàÐÍ 0£º´®¿Ú1 sd¿¨ 1£º´®¿Ú2
+	char cmdbuffer[BUFSIZE][MAX_CMD_SIZE];	//gcodeï¿½ï¿½ï¿½î»ºï¿½ï¿½
+	char type[BUFSIZE];						//gcodeï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ô´ï¿½ï¿½ï¿½ï¿½ 0ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½1 sdï¿½ï¿½ 1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½2
 }CMDBUFF;
 
 #define CRITICAL_SECTION_START  __NOP();//__disable_irq();
@@ -139,13 +142,13 @@ float mbl_get_z(float x,float y);
 
 #endif
 #ifdef LASER
-extern u8 LaserSwitch;	//¼¤¹âÍ·¿ª¹Ø±êÖ¾ 0 ¹Ø 1¿ª
+extern u8 LaserSwitch;	//ï¿½ï¿½ï¿½ï¿½Í·ï¿½ï¿½ï¿½Ø±ï¿½Ö¾ 0 ï¿½ï¿½ 1ï¿½ï¿½
 #endif
 
 
 extern bool pictr_flag,bmp_flag;
 extern u16 pic_size;
-extern float TempPosition[2];	//xyÖá×ø±ê»º´æ
+extern float TempPosition[2];	//xyï¿½ï¿½ï¿½ï¿½ï¿½ê»ºï¿½ï¿½
 
 
 #endif
