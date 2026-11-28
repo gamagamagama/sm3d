@@ -27,321 +27,21 @@ Project File Date:  11/28/2026
 <h2>Output:</h2>
 *** Using Compiler 'V6.24', folder: 'C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\Bin'
 Build target 'SM3D'
-assembling startup_stm32f40xx.s...
-compiling stm32f4xx_cec.c...
-compiling stm32f4xx_crc.c...
-compiling misc.c...
-../../Libraries/CMSIS/Device/ST/STM32F4xx/Source/Templates/system_stm32f4xx.c(760): warning: while loop has empty body [-Wempty-body]
-  760 |                 while((RCC->CFGR & (uint32_t)RCC_CFGR_SWS) != RCC_CFGR_SWS_PLL);
-      |                                                                                ^
-../../Libraries/CMSIS/Device/ST/STM32F4xx/Source/Templates/system_stm32f4xx.c(760): note: put the semicolon on a separate line to silence this warning
-1 warning generated.
-compiling system_stm32f4xx.c...
-compiling stm32f4xx_cryp_tdes.c...
-compiling stm32f4xx_cryp_des.c...
-compiling stm32f4xx_dac.c...
-compiling stm32f4xx_cryp.c...
-compiling stm32f4xx_adc.c...
-compiling stm32f4xx_can.c...
-compiling stm32f4xx_cryp_aes.c...
-compiling stm32f4xx_dbgmcu.c...
-compiling stm32f4xx_flash_ramfunc.c...
-compiling stm32f4xx_dcmi.c...
-compiling stm32f4xx_fmpi2c.c...
-compiling stm32f4xx_exti.c...
-compiling stm32f4xx_hash.c...
-compiling stm32f4xx_dma.c...
-compiling stm32f4xx_flash.c...
-compiling stm32f4xx_gpio.c...
-compiling stm32f4xx_fsmc.c...
-compiling stm32f4xx_hash_md5.c...
-compiling stm32f4xx_hash_sha1.c...
-compiling stm32f4xx_iwdg.c...
-compiling stm32f4xx_qspi.c...
-compiling stm32f4xx_pwr.c...
-compiling stm32f4xx_rng.c...
-compiling stm32f4xx_sai.c...
-compiling stm32f4xx_i2c.c...
-compiling stm32f4xx_sdio.c...
-compiling stm32f4xx_rcc.c...
-compiling stm32f4xx_spdifrx.c...
-compiling stm32f4xx_syscfg.c...
-compiling stm32f4xx_spi.c...
-compiling stm32f4xx_rtc.c...
-compiling stm32f4xx_wwdg.c...
-compiling stm32f4xx_usart.c...
+compiling motion_control.c...
+compiling ConfigurationStore.c...
 ../../Driver/usart.c(8): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
     8 | #include "bsp.h"
       |          ^~~~~~~
       |          "Bsp.h"
-../../Driver/usart.c(13): error: tentative definition has type 'FILE' (aka 'struct __FILE') that is never completed
-   13 | FILE __stdout;
-      |      ^
-C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\stdio.h(108): note: forward declaration of 'struct __FILE'
-  108 | typedef struct __FILE FILE;
-      |                ^
-1 warning and 1 error generated.
-compiling usart.c...
-compiling stm32f4xx_it.c...
-compiling laser.c...
-../../Driver/Bsp.c(1): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
-    1 | #include "bsp.h"
-      |          ^~~~~~~
-      |          "Bsp.h"
 1 warning generated.
-compiling Bsp.c...
-../../User/main.c(28): warning: non-portable path to file '"MMC_SD.H"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
-   28 | #include "mmc_sd.h"
-      |          ^~~~~~~~~~
-      |          "MMC_SD.H"
-../../User/main.c(30): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
-   30 | #include "bsp.h"
-      |          ^~~~~~~
-      |          "Bsp.h"
-../../User/main.c(70): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-   70 |                 printf(">>SPI FLASH<BB><B9>û<D3><D0><CE>ļ<FE>ϵͳ<A3><AC><BC><B4><BD><AB><BD><F8><D0>и<F1>ʽ<BB><AF>...\r\n");
-      |                                    ^~~~~~~~ ~~~~~~~~~~~~ ~~~~  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~ ~~~~~~~~
-../../User/main.c(76): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-   76 |                         printf(">>SPI FLASH<D2>ѳɹ<A6><B8><F1>ʽ<BB><AF><CE>ļ<FE>ϵͳ<A1><A3>\r\n");
-      |                                            ^~~~  ~~~~~~~~~~~~ ~~~~~~~~~~~~ ~~~~  ~~~~~~~~
-../../User/main.c(84): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-   84 |                         printf("<<<B8><F1>ʽ<BB><AF>ʧ<B0><DC>.>>\r\n");
-      |                                   ^~~~~~~~ ~~~~~~~~ ~~~~~~~~
-../../User/main.c(118): warning: passing 'char[2]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  118 |         if(exf_getfree("0", &total, &free))     //getc sd card free size
-      |                        ^~~
-../../FATFS/exfuns\exfuns.h(43): note: passing argument to parameter 'drv' here
-   43 | u8 exf_getfree(u8 *drv,u32 *total,u32 *free);   //<B5>õ<BD><B4><C5><C5><CC><D7><DC><C8><DD><C1><BF><BA><CD>ʣ<D3><E0><C8><DD><C1><BF>
-      |                    ^
-../../User/main.c(143): warning: passing 'char[2]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  143 |         if(exf_getfree("1", &total, &free))     //getc spi flash free size
-      |                        ^~~
-../../FATFS/exfuns\exfuns.h(43): note: passing argument to parameter 'drv' here
-   43 | u8 exf_getfree(u8 *drv,u32 *total,u32 *free);   //<B5>õ<BD><B4><C5><C5><CC><D7><DC><C8><DD><C1><BF><BA><CD>ʣ<D3><E0><C8><DD><C1><BF>
-      |                    ^
-../../User/main.c(166): warning: passing 'char[23]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  166 |                 gui_show_string("Font is being upgraded", 0, 0, res * 8, 16, 16, BLACK);
-      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~
-../../Gui\guix.h(127): note: passing argument to parameter 'str' here
-  127 | void gui_show_string(u8*str,u16 x,u16 y,u16 width,u16 height,u8 font,u16 fcolor);
-      |                         ^
-../../User/main.c(183): warning: passing 'char[26]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  183 |                 gui_show_string("Picture is being upgraded", 0, 0, res * 8, 16, 16, BLACK);
-      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
-../../Gui\guix.h(127): note: passing argument to parameter 'str' here
-  127 | void gui_show_string(u8*str,u16 x,u16 y,u16 width,u16 height,u8 font,u16 fcolor);
-      |                         ^
-9 warnings generated.
-compiling main.c...
-compiling stm32f4xx_tim.c...
-compiling 24cxx.c...
-compiling sys.c...
+compiling usart.c...
 ../../Driver/delay.c(14): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
    14 | #include "bsp.h"
       |          ^~~~~~~
       |          "Bsp.h"
 1 warning generated.
 compiling delay.c...
-compiling watchdog.c...
-compiling iic.c...
-compiling stmflash.c...
-compiling sdio_sdcard.c...
-../../Hardware/TOUCH/touch.c(292): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[121]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  292 | const u8 *TP_REMIND_MSG_TBL = "Please use the stylus click the cross on the screen.The cross will always move until the screen adjustment is completed.";
-      |           ^                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-../../Hardware/TOUCH/touch.c(298): warning: passing 'char[4]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  298 |         LCD_ShowString(40, 160, lcddev.width, lcddev.height, 16, "x1:");
-      |                                                                  ^~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-../../Hardware/TOUCH/touch.c(299): warning: passing 'char[4]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  299 |         LCD_ShowString(40 + 80, 160, lcddev.width, lcddev.height, 16, "y1:");
-      |                                                                       ^~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-../../Hardware/TOUCH/touch.c(300): warning: passing 'char[4]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  300 |         LCD_ShowString(40, 180, lcddev.width, lcddev.height, 16, "x2:");
-      |                                                                  ^~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-../../Hardware/TOUCH/touch.c(301): warning: passing 'char[4]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  301 |         LCD_ShowString(40 + 80, 180, lcddev.width, lcddev.height, 16, "y2:");
-      |                                                                       ^~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-../../Hardware/TOUCH/touch.c(302): warning: passing 'char[4]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  302 |         LCD_ShowString(40, 200, lcddev.width, lcddev.height, 16, "x3:");
-      |                                                                  ^~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-../../Hardware/TOUCH/touch.c(303): warning: passing 'char[4]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  303 |         LCD_ShowString(40 + 80, 200, lcddev.width, lcddev.height, 16, "y3:");
-      |                                                                       ^~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-../../Hardware/TOUCH/touch.c(304): warning: passing 'char[4]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  304 |         LCD_ShowString(40, 220, lcddev.width, lcddev.height, 16, "x4:");
-      |                                                                  ^~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-../../Hardware/TOUCH/touch.c(305): warning: passing 'char[4]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  305 |         LCD_ShowString(40 + 80, 220, lcddev.width, lcddev.height, 16, "y4:");
-      |                                                                       ^~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-../../Hardware/TOUCH/touch.c(306): warning: passing 'char[8]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  306 |         LCD_ShowString(40, 240, lcddev.width, lcddev.height, 16, "fac is:");
-      |                                                                  ^~~~~~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-../../Hardware/TOUCH/touch.c(435): warning: using integer absolute value function 'abs' when argument is of floating point type [-Wabsolute-value]
-  435 |                                         if(abs(tp_dev.xfac) > 2 || abs(tp_dev.yfac) > 2) //<B4><A5><C6><C1><BA><CD>Ԥ<C9><E8><B5><C4><CF>෴<C1><CB>.
-      |                                            ^
-../../Hardware/TOUCH/touch.c(435): note: use function 'fabsf' instead
-  435 |                                         if(abs(tp_dev.xfac) > 2 || abs(tp_dev.yfac) > 2) //<B4><A5><C6><C1><BA><CD>Ԥ<C9><E8><B5><C4><CF>෴<C1><CB>.
-      |                                            ^~~
-      |                                            fabsf
-../../Hardware/TOUCH/touch.c(435): warning: using integer absolute value function 'abs' when argument is of floating point type [-Wabsolute-value]
-  435 |                                         if(abs(tp_dev.xfac) > 2 || abs(tp_dev.yfac) > 2) //<B4><A5><C6><C1><BA><CD>Ԥ<C9><E8><B5><C4><CF>෴<C1><CB>.
-      |                                                                    ^
-../../Hardware/TOUCH/touch.c(435): note: use function 'fabsf' instead
-  435 |                                         if(abs(tp_dev.xfac) > 2 || abs(tp_dev.yfac) > 2) //<B4><A5><C6><C1><BA><CD>Ԥ<C9><E8><B5><C4><CF>෴<C1><CB>.
-      |                                                                    ^~~
-      |                                                                    fabsf
-../../Hardware/TOUCH/touch.c(440): warning: passing 'char[18]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  440 |                                                 LCD_ShowString(40, 26, lcddev.width, lcddev.height, 16, "TP Need readjust!");
-      |                                                                                                         ^~~~~~~~~~~~~~~~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-../../Hardware/TOUCH/touch.c(456): warning: passing 'char[24]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  456 |                                         LCD_ShowString(35, 110, lcddev.width, lcddev.height, 16, "Touch Screen Adjust OK!"); //У<D5><FD><CD><EA><B3><C9>
-      |                                                                                                  ^~~~~~~~~~~~~~~~~~~~~~~~~
-../../Hardware/LCD\lcd.h(119): note: passing argument to parameter 'p' here
-  119 | void LCD_ShowString(u16 x,u16 y,u16 width,u16 height,u8 size,u8 *p);            //<CF><D4>ʾһ<B8><F6><D7>ַ<FB><B4><AE>,12/16<D7><D6><CC><E5>
-      |                                                                  ^
-14 warnings generated.
-compiling touch.c...
-compiling sd_spi.c...
-../../FATFS/src/diskio.c(16): warning: non-portable path to file '"MMC_SD.H"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
-   16 | #include "mmc_sd.h"
-      |          ^~~~~~~~~~
-      |          "MMC_SD.H"
-1 warning generated.
-compiling diskio.c...
-compiling malloc.c...
-../../FATFS/exfuns/exfuns.c(25): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   25 |         {"BIN"},                        //BIN<CE>ļ<FE>
-      |          ^~~~~
-../../FATFS/exfuns/exfuns.c(26): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   26 |         {"LRC"},                        //LRC<CE>ļ<FE>
-      |          ^~~~~
-../../FATFS/exfuns/exfuns.c(27): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   27 |         {"NES"},                        //NES<CE>ļ<FE>
-      |          ^~~~~
-../../FATFS/exfuns/exfuns.c(28): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   28 |         {"TXT", "C", "H"},      //<CE>ı<BE><CE>ļ<FE>
-      |          ^~~~~
-../../FATFS/exfuns/exfuns.c(28): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[2]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   28 |         {"TXT", "C", "H"},      //<CE>ı<BE><CE>ļ<FE>
-      |                 ^~~
-../../FATFS/exfuns/exfuns.c(28): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[2]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   28 |         {"TXT", "C", "H"},      //<CE>ı<BE><CE>ļ<FE>
-      |                      ^~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |          ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                 ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                        ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                               ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                                      ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                                             ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                                                    ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                                                           ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                                                                  ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                                                                         ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                                                                                ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                                                                                       ^~~~~
-../../FATFS/exfuns/exfuns.c(29): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[5]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   29 |         {"MP1", "MP2", "MP3", "MP4", "M4A", "3GP", "3G2", "OGG", "ACC", "WMA", "WAV", "MID", "FLAC"}, //<D2><F4><C0><D6><CE>ļ<FE>
-      |                                                                                              ^~~~~~
-../../FATFS/exfuns/exfuns.c(30): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   30 |         {"BMP", "JPG", "JPEG", "GIF"}, //ͼƬ<CE>ļ<FE>
-      |          ^~~~~
-../../FATFS/exfuns/exfuns.c(30): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   30 |         {"BMP", "JPG", "JPEG", "GIF"}, //ͼƬ<CE>ļ<FE>
-      |                 ^~~~~
-../../FATFS/exfuns/exfuns.c(30): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[5]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   30 |         {"BMP", "JPG", "JPEG", "GIF"}, //ͼƬ<CE>ļ<FE>
-      |                        ^~~~~~
-../../FATFS/exfuns/exfuns.c(30): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   30 |         {"BMP", "JPG", "JPEG", "GIF"}, //ͼƬ<CE>ļ<FE>
-      |                                ^~~~~
-../../FATFS/exfuns/exfuns.c(31): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[6]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   31 |         {"GCODE", "GCO", "LGCO","NC"},                  //GCODE<CE>ļ<FE>
-      |          ^~~~~~~
-../../FATFS/exfuns/exfuns.c(31): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   31 |         {"GCODE", "GCO", "LGCO","NC"},                  //GCODE<CE>ļ<FE>
-      |                   ^~~~~
-../../FATFS/exfuns/exfuns.c(31): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[5]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   31 |         {"GCODE", "GCO", "LGCO","NC"},                  //GCODE<CE>ļ<FE>
-      |                          ^~~~~~
-../../FATFS/exfuns/exfuns.c(31): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[3]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   31 |         {"GCODE", "GCO", "LGCO","NC"},                  //GCODE<CE>ļ<FE>
-      |                                 ^~~~
-../../FATFS/exfuns/exfuns.c(83): warning: expression which evaluates to zero treated as a null pointer constant of type 'u8 *' (aka 'unsigned char *') [-Wnon-literal-null-conversion]
-   83 |         u8 *attr = '\0'; //<BA><F3><U+05FA><C3><FB>
-      |                    ^~~~
-28 warnings generated.
-compiling exfuns.c...
-../../Hardware/SPIFLASH/bsp_spi_flash.c(571): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  571 |         FLASH_ERROR("SPI <B5>ȴ<FD><B3><AC>ʱ!errorCode = %d", errorCode);
-      |                          ^~~~ ~~~~~~~~~~~~
-../../Hardware/SPIFLASH\bsp_spi_flash.h(82): note: expanded from macro 'FLASH_ERROR'
-   82 | #define FLASH_ERROR(fmt,arg...)          printf("<<-FLASH-ERROR->> "fmt"\n",##arg)
-      |                                                                     ^~~
-1 warning generated.
-compiling bsp_spi_flash.c...
-compiling MMC_SD.C...
-compiling cc936.c...
-compiling lcd.c...
-../../Step_motor/stepper.c(11): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
-   11 | #include "bsp.h"
-      |          ^~~~~~~
-      |          "Bsp.h"
-1 warning generated.
-compiling stepper.c...
+compiling laser.c...
 ../../APP/gcodeplayer.c(14): warning: non-portable path to file '"MMC_SD.H"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
    14 | #include "mmc_sd.h"
       |          ^~~~~~~~~~
@@ -482,7 +182,84 @@ C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(335): 
       |                                    ^~~~~~~~~~~
 15 warnings generated.
 compiling gcodeplayer.c...
-compiling ConfigurationStore.c...
+../../User/main.c(28): warning: non-portable path to file '"MMC_SD.H"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
+   28 | #include "mmc_sd.h"
+      |          ^~~~~~~~~~
+      |          "MMC_SD.H"
+../../User/main.c(30): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
+   30 | #include "bsp.h"
+      |          ^~~~~~~
+      |          "Bsp.h"
+../../User/main.c(70): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+   70 |                 printf(">>SPI FLASH<BB><B9>û<D3><D0><CE>ļ<FE>ϵͳ<A3><AC><BC><B4><BD><AB><BD><F8><D0>и<F1>ʽ<BB><AF>...\r\n");
+      |                                    ^~~~~~~~ ~~~~~~~~~~~~ ~~~~  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~ ~~~~~~~~
+../../User/main.c(76): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+   76 |                         printf(">>SPI FLASH<D2>ѳɹ<A6><B8><F1>ʽ<BB><AF><CE>ļ<FE>ϵͳ<A1><A3>\r\n");
+      |                                            ^~~~  ~~~~~~~~~~~~ ~~~~~~~~~~~~ ~~~~  ~~~~~~~~
+../../User/main.c(84): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+   84 |                         printf("<<<B8><F1>ʽ<BB><AF>ʧ<B0><DC>.>>\r\n");
+      |                                   ^~~~~~~~ ~~~~~~~~ ~~~~~~~~
+../../User/main.c(118): warning: passing 'char[2]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  118 |         if(exf_getfree("0", &total, &free))     //getc sd card free size
+      |                        ^~~
+../../FATFS/exfuns\exfuns.h(43): note: passing argument to parameter 'drv' here
+   43 | u8 exf_getfree(u8 *drv,u32 *total,u32 *free);   //<B5>õ<BD><B4><C5><C5><CC><D7><DC><C8><DD><C1><BF><BA><CD>ʣ<D3><E0><C8><DD><C1><BF>
+      |                    ^
+../../User/main.c(143): warning: passing 'char[2]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  143 |         if(exf_getfree("1", &total, &free))     //getc spi flash free size
+      |                        ^~~
+../../FATFS/exfuns\exfuns.h(43): note: passing argument to parameter 'drv' here
+   43 | u8 exf_getfree(u8 *drv,u32 *total,u32 *free);   //<B5>õ<BD><B4><C5><C5><CC><D7><DC><C8><DD><C1><BF><BA><CD>ʣ<D3><E0><C8><DD><C1><BF>
+      |                    ^
+../../User/main.c(166): warning: passing 'char[23]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  166 |                 gui_show_string("Font is being upgraded", 0, 0, res * 8, 16, 16, BLACK);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+../../Gui\guix.h(127): note: passing argument to parameter 'str' here
+  127 | void gui_show_string(u8*str,u16 x,u16 y,u16 width,u16 height,u8 font,u16 fcolor);
+      |                         ^
+../../User/main.c(183): warning: passing 'char[26]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  183 |                 gui_show_string("Picture is being upgraded", 0, 0, res * 8, 16, 16, BLACK);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../Gui\guix.h(127): note: passing argument to parameter 'str' here
+  127 | void gui_show_string(u8*str,u16 x,u16 y,u16 width,u16 height,u8 font,u16 fcolor);
+      |                         ^
+9 warnings generated.
+compiling main.c...
+../../Thermistor/temperature.c(21): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
+   21 | #include "bsp.h"
+      |          ^~~~~~~
+      |          "Bsp.h"
+1 warning generated.
+compiling temperature.c...
+../../SM/planner.c(29): warning: duplicate 'volatile' declaration specifier [-Wduplicate-decl-specifier]
+   29 | volatile volatile float axis_steps_per_unit[4] = DEFAULT_AXIS_STEPS_PER_UNIT;   //�ƶ�1mm��step��
+      |          ^
+../../SM/planner.c(387): warning: passing 'volatile long[4]' to parameter of type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  387 |         memset(position, 0, sizeof(position)); // clear position
+      |                ^~~~~~~~
+C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(321): note: passing argument to parameter here
+  321 | extern _ARMABI void *memset(void * /*s*/, int /*c*/, size_t /*n*/) __attribute__((__nonnull__(1)));
+      |                                         ^
+../../SM/planner.c(1007): warning: passing 'volatile float[4]' to parameter of type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 1007 |         memcpy(previous_speed, current_speed, sizeof(previous_speed)); // previous_speed[] = current_speed[]
+      |                ^~~~~~~~~~~~~~
+C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(58): note: passing argument to parameter here
+   58 | extern _ARMABI void *memcpy(void * __restrict /*s1*/,
+      |                                                     ^
+../../SM/planner.c(1047): warning: passing 'volatile long[4]' to parameter of type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 1047 |         memcpy(position, target, sizeof(target)); // position[] = target[]
+      |                ^~~~~~~~
+C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(58): note: passing argument to parameter here
+   58 | extern _ARMABI void *memcpy(void * __restrict /*s1*/,
+      |                                                     ^
+4 warnings generated.
+compiling planner.c...
+../../Step_motor/stepper.c(11): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
+   11 | #include "bsp.h"
+      |          ^~~~~~~
+      |          "Bsp.h"
+1 warning generated.
+compiling stepper.c...
 ../../APP/sm_plus.c(12): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
    12 | #include "bsp.h"
       |          ^~~~~~~
@@ -679,9 +456,6 @@ C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\stdio.h(417): n
 ../../Hardware/KimHD\App_Language.h(428): note: expanded from macro 'USR_UsrLog'
   428 | #define  USR_UsrLog(...)    printf(__VA_ARGS__);\
       |                                    ^~~~~~~~~~~
-../../APP/sm_plus.c(914): error: call to undeclared function 'code_seen'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
-  914 |                 if(code_seen('G') && i == 0)    //just get the last E axis cmd
-      |                    ^
 ../../APP/sm_plus.c(1005): warning: format specifies type 'unsigned int' but the argument has type 'DWORD' (aka 'unsigned long') [-Wformat]
  1005 |                 USR_UsrLog("fptr=%x", card.fgcode.fptr);
       |                                  ~~   ^~~~~~~~~~~~~~~~
@@ -707,42 +481,9 @@ C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(77): n
 C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(77): note: passing argument to parameter here
    77 | extern _ARMABI char *strcpy(char * __restrict /*s1*/, const char * __restrict /*s2*/) __attribute__((__nonnull__(1,2)));
       |                                                                                     ^
-36 warnings and 1 error generated.
+36 warnings generated.
 compiling sm_plus.c...
-../../Thermistor/temperature.c(21): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
-   21 | #include "bsp.h"
-      |          ^~~~~~~
-      |          "Bsp.h"
-1 warning generated.
-compiling temperature.c...
-compiling ff.c...
-compiling motion_control.c...
-compiling piclib.c...
-compiling bmp.c...
-compiling gif.c...
-../../SM/planner.c(29): warning: duplicate 'volatile' declaration specifier [-Wduplicate-decl-specifier]
-   29 | volatile volatile float axis_steps_per_unit[4] = DEFAULT_AXIS_STEPS_PER_UNIT;   //�ƶ�1mm��step��
-      |          ^
-../../SM/planner.c(387): warning: passing 'volatile long[4]' to parameter of type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
-  387 |         memset(position, 0, sizeof(position)); // clear position
-      |                ^~~~~~~~
-C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(321): note: passing argument to parameter here
-  321 | extern _ARMABI void *memset(void * /*s*/, int /*c*/, size_t /*n*/) __attribute__((__nonnull__(1)));
-      |                                         ^
-../../SM/planner.c(1007): warning: passing 'volatile float[4]' to parameter of type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
- 1007 |         memcpy(previous_speed, current_speed, sizeof(previous_speed)); // previous_speed[] = current_speed[]
-      |                ^~~~~~~~~~~~~~
-C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(58): note: passing argument to parameter here
-   58 | extern _ARMABI void *memcpy(void * __restrict /*s1*/,
-      |                                                     ^
-../../SM/planner.c(1047): warning: passing 'volatile long[4]' to parameter of type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
- 1047 |         memcpy(position, target, sizeof(target)); // position[] = target[]
-      |                ^~~~~~~~
-C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(58): note: passing argument to parameter here
-   58 | extern _ARMABI void *memcpy(void * __restrict /*s1*/,
-      |                                                     ^
-4 warnings generated.
-compiling planner.c...
+compiling App_SystemPortConfig.c...
 ../../Gui/button.c(384): warning: passing 'u8 *' (aka 'unsigned char *') to parameter of type 'const char *' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
   384 |                         len = strlen(btnx->caption);
       |                                      ^~~~~~~~~~~~~
@@ -799,6 +540,14 @@ C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(84): n
       |                                                                                      ^
 9 warnings generated.
 compiling button.c...
+../../Gui/gui.c(449): warning: passing 'u8 *' (aka 'unsigned char *') to parameter of type 'const TCHAR *' (aka 'const char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  449 |         if(f_open(filp, index, FA_READ))
+      |                         ^~~~~
+../../FATFS/src\ff.h(212): note: passing argument to parameter 'path' here
+  212 | FRESULT f_open (FIL* fp, const TCHAR* path, BYTE mode);                         /* Open or create a file */
+      |                                       ^
+1 warning generated.
+compiling gui.c...
 ../../SM/sm_firmware.c(28): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
    28 | #include "bsp.h"
       |          ^~~~~~~
@@ -1037,173 +786,12 @@ C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\string.h(58): n
       |                                     ^
 40 warnings generated.
 compiling sm_firmware.c...
-compiling tjpgd.c...
-compiling App_InfShow.c...
-compiling App_ADC.c...
-../../Text/text.c(14): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[13]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   14 | const u8 *GBK16_SDPATH = "0:/GBK16.FON";                //GBK16<B5>Ĵ<E6><B7><C5>λ<D6><C3>
-      |           ^              ~~~~~~~~~~~~~~
-../../Text/text.c(15): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[25]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   15 | const u8 *GBK12_SDPATH = "0:/SYSTEM/FONT/GBK12.FON";            //GBK12<B5>Ĵ<E6><B7><C5>λ<D6><C3>
-      |           ^              ~~~~~~~~~~~~~~~~~~~~~~~~~~
-../../Text/text.c(16): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[13]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   16 | const u8 *GBK16_SPIFLASHPATH = "1:/GBK16.FON";          //GBK16<B5>Ĵ<E6><B7><C5>λ<D6><C3>
-      |           ^                    ~~~~~~~~~~~~~~
-../../Text/text.c(17): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[13]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   17 | const u8 *GBK12_SPIFLASHPATH = "1:/GBK12.FON";          //GBK12<B5>Ĵ<E6><B7><C5>λ<D6><C3>
-      |           ^                    ~~~~~~~~~~~~~~
-../../Text/text.c(53): warning: passing 'const u8 *' (aka 'const unsigned char *') to parameter of type 'const TCHAR *' (aka 'const char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   53 |                 if(f_open(file, GBK16_SPIFLASHPATH, FA_READ))
-      |                                 ^~~~~~~~~~~~~~~~~~
-../../FATFS/src\ff.h(212): note: passing argument to parameter 'path' here
-  212 | FRESULT f_open (FIL* fp, const TCHAR* path, BYTE mode);                         /* Open or create a file */
-      |                                       ^
-../../Text/text.c(77): warning: passing 'const u8 *' (aka 'const unsigned char *') to parameter of type 'const TCHAR *' (aka 'const char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-   77 |                 if(f_open(file, GBK12_SPIFLASHPATH, FA_READ))
-      |                                 ^~~~~~~~~~~~~~~~~~
-../../FATFS/src\ff.h(212): note: passing argument to parameter 'path' here
-  212 | FRESULT f_open (FIL* fp, const TCHAR* path, BYTE mode);                         /* Open or create a file */
-      |                                       ^
-6 warnings generated.
-compiling text.c...
-compiling scrollbar.c...
-compiling App_SystemPortConfig.c...
-../../Gui/filelistbox.c(395): warning: passing 'char[4]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  395 |                         gui_show_ptstr(filelistbox->left + 16 + 7, filelistbox->top + (FLBOX_PATH_HEIGHT - FLBOX_PTHINF_FONT) / 2, filelistbox->width + filelistbox->left, gui_phy.lcdheight, 0, filelistbox->lncolor, FLBOX_PTHINF_FONT, "...", 1); //<CF><D4>ʾ3<B5><E3>
-      |                                                                                                                                                                                                                                           ^~~~~
-../../Gui\guix.h(117): note: passing argument to parameter 'str' here
-  117 | void gui_show_ptstr(u16 x,u16 y,u16 xend,u16 yend,u16 offset,u16 color,u8 size,u8 *str,u8 mode);
-      |                                                                                    ^
-../../Gui/filelistbox.c(404): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  404 |         "<B4><C5><C5><CC><C8><DD><C1><BF>:", "<B4>űP<C8><DD><C1><BF>:", "Capacity:",
-      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-../../Gui/filelistbox.c(404): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  404 |         "<B4><C5><C5><CC><C8><DD><C1><BF>:", "<B4>űP<C8><DD><C1><BF>:", "Capacity:",
-      |                                               ^~~~  ~~~~~~~~~~~~~~~~
-../../Gui/filelistbox.c(404): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[10]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  404 |         "<B4><C5><C5><CC><C8><DD><C1><BF>:", "<B4>űP<C8><DD><C1><BF>:", "Capacity:",
-      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-../../Gui/filelistbox.c(404): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[10]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  404 |         "<B4><C5><C5><CC><C8><DD><C1><BF>:", "<B4>űP<C8><DD><C1><BF>:", "Capacity:",
-      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
-../../Gui/filelistbox.c(404): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[10]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  404 |         "<B4><C5><C5><CC><C8><DD><C1><BF>:", "<B4>űP<C8><DD><C1><BF>:", "Capacity:",
-      |                                                                         ^~~~~~~~~~~
-../../Gui/filelistbox.c(409): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  409 |         "<BF><C9><D3>ÿռ<E4>:", "<BF><C9><D3>ÿ<D5><E9>g:", "Free:",
-      |          ^~~~~~~~~~~~  ~~~~
-../../Gui/filelistbox.c(409): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  409 |         "<BF><C9><D3>ÿռ<E4>:", "<BF><C9><D3>ÿ<D5><E9>g:", "Free:",
-      |                                 ^~~~~~~~~~~~ ~~~~~~~~
-../../Gui/filelistbox.c(409): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[10]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  409 |         "<BF><C9><D3>ÿռ<E4>:", "<BF><C9><D3>ÿ<D5><E9>g:", "Free:",
-      |         ^~~~~~~~~~~~~~~~~~~~~
-../../Gui/filelistbox.c(409): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[10]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  409 |         "<BF><C9><D3>ÿռ<E4>:", "<BF><C9><D3>ÿ<D5><E9>g:", "Free:",
-      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
-../../Gui/filelistbox.c(409): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[6]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  409 |         "<BF><C9><D3>ÿռ<E4>:", "<BF><C9><D3>ÿ<D5><E9>g:", "Free:",
-      |                                                           ^~~~~~~
-../../Gui/filelistbox.c(414): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  414 |         "<CE>ļ<FE><BC><D0>:", "<CE>ļ<FE><8A>A:", "Folder:",
-      |          ^~~~ ~~~~~~~~~~~~
-../../Gui/filelistbox.c(414): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  414 |         "<CE>ļ<FE><BC><D0>:", "<CE>ļ<FE><8A>A:", "Folder:",
-      |                                ^~~~ ~~~~~~~~
-../../Gui/filelistbox.c(414): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[8]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  414 |         "<CE>ļ<FE><BC><D0>:", "<CE>ļ<FE><8A>A:", "Folder:",
-      |         ^~~~~~~~~~~~~~~~~~~~
-../../Gui/filelistbox.c(414): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[8]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  414 |         "<CE>ļ<FE><BC><D0>:", "<CE>ļ<FE><8A>A:", "Folder:",
-      |                               ^~~~~~~~~~~~~~~~~
-../../Gui/filelistbox.c(414): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[8]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  414 |         "<CE>ļ<FE><BC><D0>:", "<CE>ļ<FE><8A>A:", "Folder:",
-      |                                                  ^~~~~~~~~
-../../Gui/filelistbox.c(419): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  419 |         "  <CE>ļ<FE>:", "  <CE>ļ<FE>:", "  Files:",
-      |            ^~~~ ~~~~
-../../Gui/filelistbox.c(419): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  419 |         "  <CE>ļ<FE>:", "  <CE>ļ<FE>:", "  Files:",
-      |                            ^~~~ ~~~~
-../../Gui/filelistbox.c(419): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[8]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  419 |         "  <CE>ļ<FE>:", "  <CE>ļ<FE>:", "  Files:",
-      |         ^~~~~~~~~~~~~~
-../../Gui/filelistbox.c(419): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[8]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  419 |         "  <CE>ļ<FE>:", "  <CE>ļ<FE>:", "  Files:",
-      |                         ^~~~~~~~~~~~~~
-../../Gui/filelistbox.c(419): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[9]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  419 |         "  <CE>ļ<FE>:", "  <CE>ļ<FE>:", "  Files:",
-      |                                         ^~~~~~~~~~
-../../Gui/filelistbox.c(450): warning: assigning to 'u8 *' (aka 'unsigned char *') from 'char[3]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  450 |                 if(filelistbox->selindex == 0)mark = "0:"; //<B4><C5><C5><CC>0
-      |                                                    ^ ~~~~
-../../Gui/filelistbox.c(451): warning: assigning to 'u8 *' (aka 'unsigned char *') from 'char[3]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  451 |                 else mark = "1:"; //<B4><C5><C5><CC>1
-      |                           ^ ~~~~
-../../Gui/filelistbox.c(465): warning: assigning to 'u8 *' (aka 'unsigned char *') from 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  465 |                         mark = "KB ";
-      |                              ^ ~~~~~
-../../Gui/filelistbox.c(470): warning: assigning to 'u8 *' (aka 'unsigned char *') from 'char[4]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  470 |                         mark = "MB ";
-      |                              ^ ~~~~~
-../../Gui/filelistbox.c(518): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  518 |         {"SD<BF><A8>", "SD<BF><A8>", "SD Card",},
-      |             ^~~~~~~~
-../../Gui/filelistbox.c(518): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  518 |         {"SD<BF><A8>", "SD<BF><A8>", "SD Card",},
-      |                           ^~~~~~~~
-../../Gui/filelistbox.c(519): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  519 |         {"FLASH<B4><C5><C5><CC>", "FLASH<B4>űP", "FLASH Disk",},
-      |                ^~~~~~~~~~~~~~~~
-../../Gui/filelistbox.c(519): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-  519 |         {"FLASH<B4><C5><C5><CC>", "FLASH<B4>űP", "FLASH Disk",},
-      |                                         ^~~~
-../../Gui/filelistbox.c(518): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[5]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  518 |         {"SD<BF><A8>", "SD<BF><A8>", "SD Card",},
-      |          ^~~~~~~~~~~~
-../../Gui/filelistbox.c(518): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[5]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  518 |         {"SD<BF><A8>", "SD<BF><A8>", "SD Card",},
-      |                        ^~~~~~~~~~~~
-../../Gui/filelistbox.c(518): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[8]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  518 |         {"SD<BF><A8>", "SD<BF><A8>", "SD Card",},
-      |                                      ^~~~~~~~~
-../../Gui/filelistbox.c(519): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[10]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  519 |         {"FLASH<B4><C5><C5><CC>", "FLASH<B4>űP", "FLASH Disk",},
-      |          ^~~~~~~~~~~~~~~~~~~~~~~
-../../Gui/filelistbox.c(519): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[10]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  519 |         {"FLASH<B4><C5><C5><CC>", "FLASH<B4>űP", "FLASH Disk",},
-      |                                   ^~~~~~~~~~~~~
-../../Gui/filelistbox.c(519): warning: initializing 'const u8 *' (aka 'const unsigned char *') with an expression of type 'char[11]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  519 |         {"FLASH<B4><C5><C5><CC>", "FLASH<B4>űP", "FLASH Disk",},
-      |                                                  ^~~~~~~~~~~~
-../../Gui/filelistbox.c(644): warning: assigning to 'u8 *' (aka 'unsigned char *') from 'char[3]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  644 |                         if(filelistbox->selindex == 0)str = "0:"; //ѡ<D6>д<C5><C5><CC>0,SD<BF><A8>.
-      |                                                           ^ ~~~~
-../../Gui/filelistbox.c(645): warning: assigning to 'u8 *' (aka 'unsigned char *') from 'char[3]' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  645 |                         else str = "1:"; //<B4><C5><C5><CC>1,flash<C5><CC>
-      |                                  ^ ~~~~
-../../Gui/filelistbox.c(683): warning: passing 'char[3]' to parameter of type 'u8 *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  683 |                         filelistbox_addlist(filelistbox, "..", 1);      //<CC><ED><BC>ӷ<B5><BB><D8><C9><CF>һ<B2><E3>α<CE>ļ<FE><BC><D0>
-      |                                                          ^~~~
-../../Gui/filelistbox.c(303): note: passing argument to parameter 'name' here
-  303 | u8 filelistbox_addlist(_filelistbox_obj *filelistbox, u8 *name, u8 type)
-      |                                                           ^
-38 warnings generated.
-compiling filelistbox.c...
 ../../Hardware/KimHD/App_Timer.c(13): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
    13 | #include "bsp.h"
       |          ^~~~~~~
       |          "Bsp.h"
 1 warning generated.
 compiling App_Timer.c...
-../../Gui/gui.c(449): warning: passing 'u8 *' (aka 'unsigned char *') to parameter of type 'const TCHAR *' (aka 'const char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
-  449 |         if(f_open(filp, index, FA_READ))
-      |                         ^~~~~
-../../FATFS/src\ff.h(212): note: passing argument to parameter 'path' here
-  212 | FRESULT f_open (FIL* fp, const TCHAR* path, BYTE mode);                         /* Open or create a file */
-      |                                       ^
-1 warning generated.
-compiling gui.c...
 ../../Gui/lcd_menu.c(5): warning: non-portable path to file '"Bsp.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
     5 | #include "bsp.h"
       |          ^~~~~~~
@@ -3983,13 +3571,6 @@ C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\stdio.h(417): n
 ../../SM\sm_firmware.h(72): note: passing argument to parameter 'cmd' here
    72 | void enquecommand(const char *cmd); //put an ascii command at the end of the current buffer.
       |                               ^
-../../Gui/lcd_menu.c(3864): error: call to undeclared function 'filament_stat'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
- 3864 |                 filament_stat();        //<B6><CF><C1>ϼ<EC><B2><E2>
-      |                 ^
-../../Gui/lcd_menu.c(3864): note: did you mean 'filament_lack'?
-../../APP\sm_plus.h(138): note: 'filament_lack' declared here
-  138 | void filament_lack(void);
-      |      ^
 ../../Gui/lcd_menu.c(3916): warning: passing 'u8 *' (aka 'unsigned char *') to parameter of type 'char *' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
  3916 |                                 sprintf(fatbuf, "%dh%02dm", (usr_timer.date * 24 + usr_timer.hour), usr_timer.min);
       |                                         ^~~~~~
@@ -4915,9 +4496,461 @@ C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\stdio.h(417): n
 C:\Users\matus\AppData\Local\Keil_v5\ARM\ARMCLANG\bin\..\include\stdio.h(417): note: passing argument to parameter here
   417 | extern _ARMABI int sprintf(char * __restrict /*s*/, const char * __restrict /*format*/, ...) __attribute__((__nonnull__(1,2)));
       |                                                   ^
-899 warnings and 1 error generated.
+899 warnings generated.
 compiling lcd_menu.c...
-"..\..\Output\SM3DP.axf" - 3 Error(s), 1108 Warning(s).
+linking...
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching malloc.o(.bss.mem2base).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching malloc.o(.bss.mem1base).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching malloc.o(.bss.mem2mapbase).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching startup_stm32f40xx.o(STACK).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching malloc.o(.bss.mem1mapbase).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.card).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.block_buffer).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.CmdBuff).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.Para).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.file_name_buf).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching exfuns.o(.data.FILE_TYPE_TBL).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.text_display).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching usart.o(.bss.rx_buffer).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching usart.o(.bss.rx_buffer2).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.gcodefile_path).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.OldGcodeFilePath).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.PrintInfo).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching touch.o(.data.tp_dev).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.tp_buff1).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.SSID).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching piclib.o(.bss.picinfo).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching exfuns.o(.bss.dir).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.reprint).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.matrix_offset).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.FlBoxDir).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching exfuns.o(.bss.fileinfo).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.fromsd).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.flboxfinfo).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching malloc.o(.data.mallco_dev).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching piclib.o(.bss.pic_phy).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.extruder_offset).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.gcodefile_t).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching gui.o(.bss.gui_phy).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.LastFloderIndex).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.count_position).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.max_feedrate).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.axis_steps_per_unit).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.max_acceleration_units_per_sq_second).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.position).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.previous_speed).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.axis_steps_per_sqr_second).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.homing_feedrate).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.current_position).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.destination).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.IPADDR).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd.o(.bss.lcddev).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching gui.o(.data.in_obj).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching gui.o(.data.convert_tab).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.endstops_trigsteps).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.target_temperature).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.current_temperature_raw).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.current_temperature).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.temp_iState_max).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.temp_iState).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.temp_iState_min).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.temp_dState).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.dTerm).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.minttemp).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.data.maxttemp).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.CPUID).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.add_homeing).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.min_pos).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.max_pos).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.offset).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.base_max_pos).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.max_length).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.TIM_TimeBaseInitStructure).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching exfuns.o(.bss.fs).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching ff.o(.bss.FatFs).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.TempPosition).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_adc.o(.bss.ADCConvertedValue).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.usr_timer).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching system_stm32f4xx.o(.data.SystemCoreClock).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching main.o(.bss.uwTimingDelay).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching usart.o(.bss.__stdout).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching delay.o(.bss.timer6_millis).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sdio_sdcard.o(.bss.TransferEnd).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sdio_sdcard.o(.bss.DMAEndOfTransfer).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching touch.o(.data.TP_REMIND_MSG_TBL).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching bsp_spi_flash.o(.data.SPITimeout).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching exfuns.o(.bss.file).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching exfuns.o(.bss.ftemp).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching exfuns.o(.bss.fatbuf).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching exfuns.o(.bss.br).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching exfuns.o(.bss.bw).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.count_direction).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.deceleration_time).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.current_block).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.acceleration_time).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.counter_x).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.counter_y).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.counter_z).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.counter_e).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.step_events_completed).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.target_temperature_bed).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.current_temperature_bed_raw).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.current_temperature_bed).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.data.Kp).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.data.Ki).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.data.Kd).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.previous_millis_bed_heater).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.data.minttemp_raw.0).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.data.minttemp_raw.1).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.data.minttemp_raw.2).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.maxttemp_raw.0).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.maxttemp_raw.1).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.maxttemp_raw.2).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.bed_maxttemp_raw).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.TIM5_IRQHandler.raw_temp_0_value).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.TIM5_IRQHandler.raw_temp_1_value).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.TIM5_IRQHandler.raw_temp_2_value).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.TIM5_IRQHandler.raw_temp_bed_value).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching gcodeplayer.o(.bss.pname).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.ReadChar).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.sm_version).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.wifi_version).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.ParaVersion).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.e_steps_count).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.z_setps_count).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.show_extruder_tp).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.minsegmenttime).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.minimumfeedrate).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.acceleration).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.retract_acceleration).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.max_xy_jerk).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.max_z_jerk).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.max_e_jerk).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.mintravelfeedrate).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.autotemp_max).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.autotemp_min).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.data.autotemp_factor).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.previous_nominal_speed).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.axis_relative_modes).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.feedmultiply).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.extrudemultiply).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.fanSpeed).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.fanSpeed1).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.fanSpeed2).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.feedrate).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.bufindr).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.bufindw).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.buflen).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.starttime).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.X_MAX_POS).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.Y_MAX_POS).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.Z_MAX_POS).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.X_MAX_LENGTH).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.Y_MAX_LENGTH).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.Z_MAX_LENGTH).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.serial_count).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.strchr_pointer).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.gcode_N).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.gcode_LastN).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.BL_TOUCH_OFFSET).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.saved_feedrate).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.saved_feedmultiply).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.previous_millis_cmd).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.max_inactive_time).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.Stopped_gcode_LastN).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.next_feedrate).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.CurrentMenu).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.lastMenu).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.tempMenu).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.PrintPoint).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.CurrentFileSize).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.CurrentReadSize).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.TEXT_J).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.TEXT_M).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.key_group).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.display_next_update_millis).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.tp_scan_next_refresh_millis).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LOGO).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_ZY_DY).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_ZY_KZ).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_ZY_SD).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_ZY_3DP).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_ZY_LASER).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ1_010).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ1_011).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ1_012).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ1_013).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ1_014).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ1_015).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ1_016).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ1_030).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ1_031).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ1_009).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ2_021).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_KZ2_023).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_SZ_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_SZ_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_SZ_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_SZ_003).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_SZ_004).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_009).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_010).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_011).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_005).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_007).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_008).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_012).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_013).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_014).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_015).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YR_016).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_003).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_004).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_005).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_006).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_007).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_008).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_009).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_010).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_011).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_012).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YD_013).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_GL_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_GL_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_GL_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_GL_003).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_GL_004).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_003).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_004).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_005).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_006).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_007).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_008).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_009).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_010).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_JC_011).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_003).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_004).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_005).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_006).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_007).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_008).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_010).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_LV_011).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FS_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FS_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FS_004).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FS_005).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FS_006).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FS_007).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FS_008).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YY_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YY_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YY_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YY_003).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YY_004).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YY_005).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YY_006).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YY_007).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_YY_008).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_ZT_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_ZT_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_ZT_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_003).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_004).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_005).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_006).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_007).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_008).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_106).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_107).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_108).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_009).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DY_012).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYKZ_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYKZ_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYKZ_005).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYKZ_006).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYKZ_007).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYKZ_008).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYKZ_009).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYKZ_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYKZ_011).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYKZ_012).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYSD_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYSD_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYSD_003).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_DYSD_004).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FILE_000).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FILE_001).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FILE_002).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.PTH_FILE_003).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.OldTemperature).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.OldE_Position).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.OldE_Steps).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.length).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.last_zlength).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.hexbuf).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.speed_temprature_factor).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.screen_key_group).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.RecordCurrent_temperature1).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.RecordCurrent_temperature_bed).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching text.o(.data.GBK16_SPIFLASHPATH).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching text.o(.data.GBK12_SPIFLASHPATH).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.NVIC_InitStructure).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.timer7_millis).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching errno.o(.data).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.soft_pwm).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.pid_reset).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.ChildData).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching delay.o(.bss.fac_ms).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd.o(.bss.POINT_COLOR).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd.o(.data.BACK_COLOR).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching ff.o(.bss.Fsid).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.TIME2_nominal).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.acc_step_rate).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.MOTO_TIMER).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.UpdateFlg).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.pic_size).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.extruder_speed).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.last_temp1).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.last_temp2).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.LastIndex).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.data.TIM2_CCRV1).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.data.TIM2_CCRV2).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.data.TIM2_CCRV3).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.data.TIM2_CCRV4).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.TargetTemperature_millis).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.x_pos).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.y_pos).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.data.TimeAdj).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching bsp.o(.bss.FunctionCode).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching bsp.o(.data.WWDG_CNT).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching delay.o(.bss.fac_us).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sdio_sdcard.o(.bss.TransferError).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching touch.o(.data.CMD_RDX).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching touch.o(.data.CMD_RDY).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching mmc_sd.o(.bss.SD_Type).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.subsection_x_value).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.subsection_y_value).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.subsection_z_value).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.subsection_e0_value).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.subsection_e1_value).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.endstop_x_hit).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.endstop_y_hit).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.endstop_z_hit).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.check_endstops).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.bss.step_loops).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.old_x_min_endstop).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.old_y_min_endstop).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.old_z_min_endstop).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching stepper.o(.data.old_z_max_endstop).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.soft_pwm_bed).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.temp_meas_ready).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.data.pid_offset).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.e).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.TIM5_IRQHandler.temp_count).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching temperature.o(.bss.TIM5_IRQHandler.temp_state).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.BeepFlg).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.BeepSwitch).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.INVERT_X_DIR).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.INVERT_Y_DIR).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.INVERT_Z_DIR).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.INVERT_E0_DIR).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.INVERT_E1_DIR).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.INVERT_E2_DIR).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.X_ENDSTOPS_INVERTING).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.Y_ENDSTOPS_INVERTING).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.Z_ENDSTOPS_INVERTING).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.U_ENDSTOPS_INVERTING).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.V_ENDSTOPS_INVERTING).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.W_ENDSTOPS_INVERTING).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.LevelMode).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.data.EXTRUDER_NUM).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_plus.o(.bss.show_temperature.index_tp1).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.autotemp_enabled).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.allow_cold_extrude).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.block_buffer_head).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching planner.o(.bss.block_buffer_tail).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.pictr_flag).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.bmp_flag).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.active_extruder).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.Stopped).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.LaserSwitch).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.oldfilamentstat).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.old_usr_timer_sec).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.comment_mode).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.mbl_active).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.mbl_flg).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.data.home_all_axis).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.relative_mode).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching sm_firmware.o(.bss.tmp_extruder).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching button.o(.bss.screen_key_chk.screen_key).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.redraw_menu).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.windows_flag).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.gcodefile_index_sub).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.btnshow_change_flag).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.gcodefile_num).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.MotorOutRangeFlag).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.CheckMotorOutRangeFlag).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.display_redraw).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.PrinterMode).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.CheckPrintFlg).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.heat_unit).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.preheat_choice).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.factor_move).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.factor_extruder).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.LevelingFlg).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.StepValue).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.fan_diy_speed).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.fan_diy_num).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.old_print_stat).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.old_print_pross).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.display_switch).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.last_bedtem).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.last_min).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.filament_flg).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.speed_factor_diy).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.data.extrudemulti_factor_diy).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.PathNum).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.LastNum).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.LimitFlg).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.RePopout).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.error_diy.old_error_data).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.ErrorData).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.temperatureCheckStep).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.BedCheckStep).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.NozzleMaxErrorCounter).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.NozzleMinErrorCounter).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.BedMaxErrorCounter).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.BedMinErrorCounter).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.BedHeatOutControlErrorCounter).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching lcd_menu.o(.bss.NozzleHeatOutControlErrorCounter).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.TargetBed_millis).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.PwmCount).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.BeepCount).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.TargetTemperatureChangeFlag).
+..\..\Output\SM3DP.axf: Error: L6406E: No space in execution regions with .ANY selector matching app_timer.o(.bss.TargetBedChangeFlag).
+..\..\Output\SM3DP.axf: Error: L6407E: Sections of aggregate size 0x5302c bytes could not fit into .ANY selector(s).
+Not enough information to list image symbols.
+Not enough information to list load addresses in the image map.
+Finished: 2 information, 0 warning and 448 error messages.
+"..\..\Output\SM3DP.axf" - 448 Error(s), 1018 Warning(s).
 
 <h2>Software Packages used:</h2>
 
@@ -4930,7 +4963,7 @@ Package Vendor: Keil
 
 <h2>Collection of Component Files used:</h2>
 Target not created.
-Build Time Elapsed:  00:00:16
+Build Time Elapsed:  00:00:18
 </pre>
 </body>
 </html>

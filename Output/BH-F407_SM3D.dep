@@ -1348,7 +1348,7 @@ I (..\..\Hardware\24CXX\24cxx.h)(0x6B0B590C)
 I (..\..\Driver\iic.h)(0x6B0B590C)
 I (..\..\Hardware\SDIO\sdio_sdcard.h)(0x6B0B590C)
 I (..\..\Malloc\malloc.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -1440,7 +1440,7 @@ I (..\..\Picture\tjpgd.h)(0x6B0B590C)
 I (..\..\Picture\integer.h)(0x6B0B590C)
 I (..\..\Picture\gif.h)(0x6B0B590C)
 I (..\..\Thermistor\temperature.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -1488,7 +1488,7 @@ I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dac.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dcmi.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_fsmc.h)(0x6B0B590C)
 I (..\..\User\main.h)(0x6B0B590C)
-F (..\..\Driver\usart.c)(0x6B0B590C)(-xc --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -I ../../Libraries/CMSIS/Device/ST/STM32F4xx/Include -I ../../Libraries/CMSIS/Include -I ../../Libraries/STM32F4xx_StdPeriph_Driver/inc -I ../../Driver -I ../../User -I ../../APP -I ../../FATFS/src -I ../../FATFS/exfuns -I ../../Hardware/24CXX -I ../../Hardware/PWMOUTPUT -I ../../Hardware/SD -I ../../Hardware/SWITCH -I ../../Hardware/WATCHDOG -I ../../Step_motor -I ../../Thermistor -I ../../Malloc -I ../../Hardware/TOUCH -I ../../Text -I ../../Picture -I ../../Gui -I ../../Hardware/LCD -I ../../quicklz -I ../../Hardware/STMFLASH -I ../../SM -I ../../Hardware/SPIFLASH -I ../../qrencode -I ../../Hardware/SD_2 -I ../../Hardware/SD_SPI -I ../../Hardware/SD -I ../../Hardware/SDIO -I ../../Hardware/RNG -I ../../Hardware/KimHD -I ../../Hardware/LSAER-IC:/Users/matus/AppData/Local/Arm/Packs/Keil/STM32F4xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F407xx -DUSE_STDPERIPH_DRIVER -DSTM32F40_41xxx-o ../../output/usart.o -MMD)
+F (..\..\Driver\usart.c)(0x6B0B5B7A)(-xc --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -I ../../Libraries/CMSIS/Device/ST/STM32F4xx/Include -I ../../Libraries/CMSIS/Include -I ../../Libraries/STM32F4xx_StdPeriph_Driver/inc -I ../../Driver -I ../../User -I ../../APP -I ../../FATFS/src -I ../../FATFS/exfuns -I ../../Hardware/24CXX -I ../../Hardware/PWMOUTPUT -I ../../Hardware/SD -I ../../Hardware/SWITCH -I ../../Hardware/WATCHDOG -I ../../Step_motor -I ../../Thermistor -I ../../Malloc -I ../../Hardware/TOUCH -I ../../Text -I ../../Picture -I ../../Gui -I ../../Hardware/LCD -I ../../quicklz -I ../../Hardware/STMFLASH -I ../../SM -I ../../Hardware/SPIFLASH -I ../../qrencode -I ../../Hardware/SD_2 -I ../../Hardware/SD_SPI -I ../../Hardware/SD -I ../../Hardware/SDIO -I ../../Hardware/RNG -I ../../Hardware/KimHD -I ../../Hardware/LSAER-IC:/Users/matus/AppData/Local/Arm/Packs/Keil/STM32F4xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F407xx -DUSE_STDPERIPH_DRIVER -DSTM32F40_41xxx-o ../../output/usart.o -MMD)
 I (..\..\Driver\sys.h)(0x6B0B590C)
 I (..\..\Libraries\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x6B0B590C)
 I (..\..\Libraries\CMSIS\Include\core_cm4.h)(0x6B0B590C)
@@ -1601,7 +1601,7 @@ I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_can.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dac.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dcmi.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_fsmc.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -2182,7 +2182,7 @@ I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_can.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dac.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dcmi.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_fsmc.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -2259,7 +2259,7 @@ I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_can.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dac.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dcmi.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_fsmc.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -2340,7 +2340,7 @@ I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_can.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dac.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dcmi.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_fsmc.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -2426,7 +2426,7 @@ I (..\..\Hardware\24CXX\24cxx.h)(0x6B0B590C)
 I (..\..\Driver\iic.h)(0x6B0B590C)
 I (..\..\Hardware\SDIO\sdio_sdcard.h)(0x6B0B590C)
 I (..\..\Malloc\malloc.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -2456,7 +2456,7 @@ I (..\..\Driver\bsp.h)(0x6B0B590C)
 I (..\..\Hardware\KimHD\App_Language.h)(0x6B0B590C)
 I (..\..\Hardware\KimHD\App_Timer.h)(0x6B0B590C)
 F (..\..\SM\ConfigurationStore.c)(0x6B0B590C)(-xc --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -I ../../Libraries/CMSIS/Device/ST/STM32F4xx/Include -I ../../Libraries/CMSIS/Include -I ../../Libraries/STM32F4xx_StdPeriph_Driver/inc -I ../../Driver -I ../../User -I ../../APP -I ../../FATFS/src -I ../../FATFS/exfuns -I ../../Hardware/24CXX -I ../../Hardware/PWMOUTPUT -I ../../Hardware/SD -I ../../Hardware/SWITCH -I ../../Hardware/WATCHDOG -I ../../Step_motor -I ../../Thermistor -I ../../Malloc -I ../../Hardware/TOUCH -I ../../Text -I ../../Picture -I ../../Gui -I ../../Hardware/LCD -I ../../quicklz -I ../../Hardware/STMFLASH -I ../../SM -I ../../Hardware/SPIFLASH -I ../../qrencode -I ../../Hardware/SD_2 -I ../../Hardware/SD_SPI -I ../../Hardware/SD -I ../../Hardware/SDIO -I ../../Hardware/RNG -I ../../Hardware/KimHD -I ../../Hardware/LSAER-IC:/Users/matus/AppData/Local/Arm/Packs/Keil/STM32F4xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F407xx -DUSE_STDPERIPH_DRIVER -DSTM32F40_41xxx-o ../../output/configurationstore.o -MMD)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\Driver\sys.h)(0x6B0B590C)
 I (..\..\Libraries\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x6B0B590C)
 I (..\..\Libraries\CMSIS\Include\core_cm4.h)(0x6B0B590C)
@@ -2530,7 +2530,7 @@ I (..\..\Text\fontupd.h)(0x6B0B590C)
 I (..\..\Hardware\SPIFLASH\bsp_spi_flash.h)(0x6B0B590C)
 I (..\..\Hardware\KimHD\App_Language.h)(0x6B0B590C)
 F (..\..\SM\motion_control.c)(0x6B0B590C)(-xc --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -I ../../Libraries/CMSIS/Device/ST/STM32F4xx/Include -I ../../Libraries/CMSIS/Include -I ../../Libraries/STM32F4xx_StdPeriph_Driver/inc -I ../../Driver -I ../../User -I ../../APP -I ../../FATFS/src -I ../../FATFS/exfuns -I ../../Hardware/24CXX -I ../../Hardware/PWMOUTPUT -I ../../Hardware/SD -I ../../Hardware/SWITCH -I ../../Hardware/WATCHDOG -I ../../Step_motor -I ../../Thermistor -I ../../Malloc -I ../../Hardware/TOUCH -I ../../Text -I ../../Picture -I ../../Gui -I ../../Hardware/LCD -I ../../quicklz -I ../../Hardware/STMFLASH -I ../../SM -I ../../Hardware/SPIFLASH -I ../../qrencode -I ../../Hardware/SD_2 -I ../../Hardware/SD_SPI -I ../../Hardware/SD -I ../../Hardware/SDIO -I ../../Hardware/RNG -I ../../Hardware/KimHD -I ../../Hardware/LSAER-IC:/Users/matus/AppData/Local/Arm/Packs/Keil/STM32F4xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F407xx -DUSE_STDPERIPH_DRIVER -DSTM32F40_41xxx-o ../../output/motion_control.o -MMD)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\Driver\sys.h)(0x6B0B590C)
 I (..\..\Libraries\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x6B0B590C)
 I (..\..\Libraries\CMSIS\Include\core_cm4.h)(0x6B0B590C)
@@ -2572,7 +2572,7 @@ I (..\..\SM\pins.h)(0x6B0B590C)
 I (..\..\Step_motor\stepper.h)(0x6B0B590C)
 I (..\..\SM\planner.h)(0x6B0B590C)
 F (..\..\SM\planner.c)(0x6B0B590C)(-xc --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -I ../../Libraries/CMSIS/Device/ST/STM32F4xx/Include -I ../../Libraries/CMSIS/Include -I ../../Libraries/STM32F4xx_StdPeriph_Driver/inc -I ../../Driver -I ../../User -I ../../APP -I ../../FATFS/src -I ../../FATFS/exfuns -I ../../Hardware/24CXX -I ../../Hardware/PWMOUTPUT -I ../../Hardware/SD -I ../../Hardware/SWITCH -I ../../Hardware/WATCHDOG -I ../../Step_motor -I ../../Thermistor -I ../../Malloc -I ../../Hardware/TOUCH -I ../../Text -I ../../Picture -I ../../Gui -I ../../Hardware/LCD -I ../../quicklz -I ../../Hardware/STMFLASH -I ../../SM -I ../../Hardware/SPIFLASH -I ../../qrencode -I ../../Hardware/SD_2 -I ../../Hardware/SD_SPI -I ../../Hardware/SD -I ../../Hardware/SDIO -I ../../Hardware/RNG -I ../../Hardware/KimHD -I ../../Hardware/LSAER-IC:/Users/matus/AppData/Local/Arm/Packs/Keil/STM32F4xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F407xx -DUSE_STDPERIPH_DRIVER -DSTM32F40_41xxx-o ../../output/planner.o -MMD)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\Driver\sys.h)(0x6B0B590C)
 I (..\..\Libraries\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x6B0B590C)
 I (..\..\Libraries\CMSIS\Include\core_cm4.h)(0x6B0B590C)
@@ -2639,7 +2639,7 @@ I (..\..\Gui\filelistbox.h)(0x6B0B590C)
 I (..\..\Gui\scrollbar.h)(0x6B0B590C)
 I (..\..\Hardware\KimHD\App_Language.h)(0x6B0B590C)
 F (..\..\SM\sm_firmware.c)(0x6B0B590C)(-xc --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -I ../../Libraries/CMSIS/Device/ST/STM32F4xx/Include -I ../../Libraries/CMSIS/Include -I ../../Libraries/STM32F4xx_StdPeriph_Driver/inc -I ../../Driver -I ../../User -I ../../APP -I ../../FATFS/src -I ../../FATFS/exfuns -I ../../Hardware/24CXX -I ../../Hardware/PWMOUTPUT -I ../../Hardware/SD -I ../../Hardware/SWITCH -I ../../Hardware/WATCHDOG -I ../../Step_motor -I ../../Thermistor -I ../../Malloc -I ../../Hardware/TOUCH -I ../../Text -I ../../Picture -I ../../Gui -I ../../Hardware/LCD -I ../../quicklz -I ../../Hardware/STMFLASH -I ../../SM -I ../../Hardware/SPIFLASH -I ../../qrencode -I ../../Hardware/SD_2 -I ../../Hardware/SD_SPI -I ../../Hardware/SD -I ../../Hardware/SDIO -I ../../Hardware/RNG -I ../../Hardware/KimHD -I ../../Hardware/LSAER-IC:/Users/matus/AppData/Local/Arm/Packs/Keil/STM32F4xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F407xx -DUSE_STDPERIPH_DRIVER -DSTM32F40_41xxx-o ../../output/sm_firmware.o -MMD)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\Driver\sys.h)(0x6B0B590C)
 I (..\..\Libraries\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x6B0B590C)
 I (..\..\Libraries\CMSIS\Include\core_cm4.h)(0x6B0B590C)
@@ -2954,7 +2954,7 @@ I (..\..\Picture\bmp.h)(0x6B0B590C)
 I (..\..\Picture\tjpgd.h)(0x6B0B590C)
 I (..\..\Picture\integer.h)(0x6B0B590C)
 I (..\..\Picture\gif.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -3077,7 +3077,7 @@ I (..\..\Picture\tjpgd.h)(0x6B0B590C)
 I (..\..\Picture\integer.h)(0x6B0B590C)
 I (..\..\Picture\gif.h)(0x6B0B590C)
 I (..\..\Thermistor\temperature.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -3183,7 +3183,7 @@ I (..\..\Picture\tjpgd.h)(0x6B0B590C)
 I (..\..\Picture\integer.h)(0x6B0B590C)
 I (..\..\Picture\gif.h)(0x6B0B590C)
 I (..\..\Thermistor\temperature.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -3376,7 +3376,7 @@ I (..\..\Picture\tjpgd.h)(0x6B0B590C)
 I (..\..\Picture\integer.h)(0x6B0B590C)
 I (..\..\Picture\gif.h)(0x6B0B590C)
 I (..\..\Thermistor\temperature.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
 I (..\..\SM\Configuration_adv.h)(0x6B0B590C)
@@ -3422,7 +3422,7 @@ I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dac.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dcmi.h)(0x6B0B590C)
 I (..\..\Libraries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_fsmc.h)(0x6B0B590C)
 I (..\..\Hardware\KimHD\App_Language.h)(0x6B0B590C)
-I (..\..\SM\sm_firmware.h)(0x6B0B590C)
+I (..\..\SM\sm_firmware.h)(0x6B0B5B7A)
 I (..\..\Driver\sys.h)(0x6B0B590C)
 I (..\..\SM\ConfigurationStore.h)(0x6B0B590C)
 I (..\..\SM\Configuration.h)(0x6B0B590C)
